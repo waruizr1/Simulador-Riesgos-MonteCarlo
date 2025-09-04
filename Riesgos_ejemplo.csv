@@ -1,0 +1,7 @@
+nombre_riesgo,categoria,probabilidad,impacto,tipo
+Retraso proveedor,Externo,0.3,5,Negativo
+Cambio requisitos,T‚cnico,0.2,8,Negativo
+Mejora tecnol¢gica,Oportunidad,0.1,-3,Positivo
+Falla infraestructura,Interno,0.05,15,Negativo
+Capacitaci¢n insuficiente,Organizacional,0.25,4,Negativo
+Ajuste presupuestal favorable,Econ¢mico,0.1,-5,Positivo
